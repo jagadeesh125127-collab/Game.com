@@ -12,6 +12,8 @@ public class ModifiedConnect4 {
         System.out.println("Welcome to Connect4");
         System.out.println("*******************");
 
+        System.out.println();
+        
         char[][] board = new char[6][7];
 
         for(char[] chars : board){
@@ -69,20 +71,21 @@ public class ModifiedConnect4 {
         final String RESET = "\u001B[0m";
         final String RED   = "\u001B[31m";
         final String BLUE  = "\u001B[34m";
+        final String BOLD = "\u001b[1m";
 
         for (char[] row : board) {
             for (char cell : row) {
                 if (cell == 'X') {
-                    System.out.print("┃"+RED + "O" + RESET);
+                    System.out.print("┃"+RED + BOLD + "O" + RESET);
                 } else if (cell == 'O') {
-                    System.out.print("┃"+BLUE + "O" + RESET);
+                    System.out.print("┃"+BLUE + BOLD + "O" + RESET);
                 } else {
                     System.out.print("┃"+cell);
                 }
             }
             System.out.println("┃");
         }
-        System.out.println("---------------");
+        System.out.println("┗━┻━┻━┻━┻━┻━┻━┛");
     }
 
     public static int get_col(char[][] board,Status status,Scanner scanner){
